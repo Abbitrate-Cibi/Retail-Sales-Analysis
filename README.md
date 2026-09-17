@@ -8,6 +8,6 @@
   - Are applied discounts driving higher purchase volume, or just eroding overall margins?
 
 * **A preview of raw retail sales data:**
-    The sales data covers the period from 2022 to 2025.This dataset is from Kaggle.
+   -The sales data covers the period from 2022 to 2025.This dataset is from Kaggle.
     
     
