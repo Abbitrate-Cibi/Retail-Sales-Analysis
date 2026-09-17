@@ -10,5 +10,6 @@
 * **A preview of raw retail sales data:**
 
      The sales data covers the period from 2022 to 2025.This dataset is from Kaggle.
+  ![Sales Data Preview](./images/raw_sales_data_preview.png)
     
     
