@@ -19,13 +19,9 @@
   The full sales dataset was cleaned using Excel and it can be accessed here : [Cleaned Retail Sales Data(2022-2025)](https://1drv.ms/x/c/a282aff7861e3197/IQDPNTdEtCgBQoU2jLDB22wdAddUrRxGkN5AaStfGCBvBGg?e=Fuq3Pj)
   ![Cleaned Sales Data](./images/cleaned_retail_sales_data.png)
 
-  # Data Cleaning Process
-
-This document outlines the systematic steps taken in Microsoft Excel to resolve missing values, format data fields, and standardise the retail sales dataset for analysis.
-
 ---
 
-## 1. Handling Missing Values
+# 1. Handling Missing Values
 
 * **Deducing Missing Prices (`Price Per Unit`):**
   * Calculated missing unit prices by dividing `Total Spent` by `Quantity` ($\text{Price Per Unit} = \frac{\text{Total Spent}}{\text{Quantity}}$). 
@@ -41,7 +37,7 @@ This document outlines the systematic steps taken in Microsoft Excel to resolve 
 
 ---
 
-## 2. Standardising Data Types & Formatting
+# 2. Standardising Data Types & Formatting
 
 * **Text Formatting (IDs & Categories):**
   * Formatted `Transaction ID`, `Customer ID`, `Category`, `Item`, `Payment Method`, and `Location` columns as **Text**.
@@ -53,7 +49,7 @@ This document outlines the systematic steps taken in Microsoft Excel to resolve 
 
 ---
 
-## 3. Visual Layout & Alignment
+# 3. Visual Layout & Alignment
 
 * **Left Alignment:**
   * Standardised cell alignment across all columns to the **left** to ensure visual consistency and improved readability across all data types.
