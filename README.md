@@ -15,5 +15,6 @@
     
 ## Data Cleaning Process
 * **A preview of the cleaned retail sales data:**
+  The full cleaned sales dataset can be accesed here : [Sales link](https://1drv.ms/x/c/a282aff7861e3197/IQDPNTdEtCgBQoU2jLDB22wdAddUrRxGkN5AaStfGCBvBGg?e=Fuq3Pj)
   ![Cleaned Sales Data](./images/cleaned_retail_sales_data.png)
   
