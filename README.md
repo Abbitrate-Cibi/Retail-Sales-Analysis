@@ -21,7 +21,7 @@
 
 ---
 
-# 1. Handling Missing Values
+ **1. Handling Missing Values**
 
 * **Deducing Missing Prices (`Price Per Unit`):**
   * Calculated missing unit prices by dividing `Total Spent` by `Quantity` ($\text{Price Per Unit} = \frac{\text{Total Spent}}{\text{Quantity}}$). 
@@ -37,7 +37,7 @@
 
 ---
 
-# 2. Standardising Data Types & Formatting
+**2. Standardising Data Types & Formatting**
 
 * **Text Formatting (IDs & Categories):**
   * Formatted `Transaction ID`, `Customer ID`, `Category`, `Item`, `Payment Method`, and `Location` columns as **Text**.
@@ -49,7 +49,7 @@
 
 ---
 
-# 3. Visual Layout & Alignment
+**3. Visual Layout & Alignment**
 
 * **Left Alignment:**
   * Standardised cell alignment across all columns to the **left** to ensure visual consistency and improved readability across all data types.
