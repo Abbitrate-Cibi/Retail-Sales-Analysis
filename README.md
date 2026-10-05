@@ -15,4 +15,5 @@
     
 ## Data Cleaning Process
 * **A preview of the cleaned retail sales data:**
+  ![Cleaned Sales Data](./images/cleaned_retail_sales_data.png)
   
