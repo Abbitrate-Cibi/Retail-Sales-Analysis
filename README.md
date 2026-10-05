@@ -18,4 +18,43 @@
    
   The full sales dataset was cleaned using Excel and it can be accessed here : [Cleaned Retail Sales Data(2022-2025)](https://1drv.ms/x/c/a282aff7861e3197/IQDPNTdEtCgBQoU2jLDB22wdAddUrRxGkN5AaStfGCBvBGg?e=Fuq3Pj)
   ![Cleaned Sales Data](./images/cleaned_retail_sales_data.png)
+
+  # Data Cleaning Process
+
+This document outlines the systematic steps taken in Microsoft Excel to resolve missing values, format data fields, and standardise the retail sales dataset for analysis.
+
+---
+
+## 1. Handling Missing Values
+
+* **Deducing Missing Prices (`Price Per Unit`):**
+  * Calculated missing unit prices by dividing `Total Spent` by `Quantity` ($\text{Price Per Unit} = \frac{\text{Total Spent}}{\text{Quantity}}$). 
+  * This successfully filled all missing price fields across the dataset.
+
+* **Addressing Unresolvable Missing Values (`Quantity` & `Total Spent`):**
+  * Identified that missing values in `Quantity` always co-occurred with missing values in `Total Spent`.
+  * Because neither value could be mathematically inferred without the other, these incomplete records will be filtered out during sales total calculations.
+
+* **Inferring Missing Product Names (`Item`):**
+  * Applied category-by-category lookup rules using nested `XLOOKUP` and `FILTER` functions, referencing the product catalog metadata from the [Retail Store Sales: Dirty for Data Cleaning](https://www.kaggle.com/datasets/ahmedmohamed2003/retail-store-sales-dirty-for-data-cleaning/data) dataset.
+  * This successfully populated all missing item names based on their unique static prices within each respective category.
+
+---
+
+## 2. Standardising Data Types & Formatting
+
+* **Text Formatting (IDs & Categories):**
+  * Formatted `Transaction ID`, `Customer ID`, `Category`, `Item`, `Payment Method`, and `Location` columns as **Text**.
+  * *Purpose:* Prevents Excel from stripping leading zeros, converting numerical IDs into scientific notation, or truncating text.
+
+* **Numeric & Currency Formatting:**
+  * Formatted `Quantity`, `Price Per Unit`, and `Total Spent` as **Number**.
+  * Added **2 decimal places** to `Price Per Unit` and `Total Spent` to align with standard currency representation.
+
+---
+
+## 3. Visual Layout & Alignment
+
+* **Left Alignment:**
+  * Standardised cell alignment across all columns to the **left** to ensure visual consistency and improved readability across all data types.
   
