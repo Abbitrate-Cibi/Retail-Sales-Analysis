@@ -13,4 +13,6 @@
   ![Sales Data Preview](./images/raw_sales_data_preview.png)
   Access the full dataset here: [Retail Sales Raw Data(2022-2025)](https://1drv.ms/x/c/a282aff7861e3197/IQDPNTdEtCgBQoU2jLDB22wdAddUrRxGkN5AaStfGCBvBGg?e=i9LoMt&nav=MTVfezE5RDE5MkRFLTRCQ0QtNDUyMS1BQ0I1LTA1MEE3N0VBRTg0N30)
     
-    
+## Data Cleaning Process
+* **A preview of the cleaned retail sales data:**
+  
