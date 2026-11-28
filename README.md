@@ -53,4 +53,7 @@
 
 * **Left Alignment:**
   * Standardised cell alignment across all columns to the **left** to ensure visual consistency and improved readability across all data types.
-  
+
+  ## Exploratory Data Analysis (Python)
+
+The full exploratory data analysis (EDA) code and rendered outputs are available in [Retail_Sales_Analysis.ipynb](Python%20Notebook/Retail_Sales_Analysis.ipynb). This notebook contains the data cleaning steps, aggregations, and tables that generate the insights and answers for each of the core business questions.
