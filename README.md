@@ -63,7 +63,7 @@ The full exploratory data analysis (EDA) code and rendered outputs are available
 ![Retail_Sales_Performance_Dashboard](./images/Retail_Sales_Performance_Dashboard.png)
 
 1. **Annual Sales by Payment Method (*Annual revenue for each payment method*)**
-   * **Insight:** Total sales stayed steady from 2022 (`R510,330`) to 2023 (`R491,312`) and reached a high in 2024 (`R524,881`), while 2025 (`R25,549`) only includes January sales. Across all full years, **Cash** brought in the most money (`R187,458` in 2024), followed closely by **Digital Wallet** (`R172,340`) and **Credit Card** (`R165,084`), with customers spending about the same amount per order (`R125–R134`) regardless of how they paid.
+   * **Insight:** Combined Annual Sales for all payment methods are relatively high from 2022 to 2024 and the low 2025 sales only represents January. Across all full years, **Cash** brought in the most money (`R187,458` in 2024), followed closely by **Digital Wallet** (`R172,340`) and **Credit Card** (`R165,084`), with customers spending about the same amount per order (`R125–R134`) regardless of how they paid.
    * **Recommendation:** Keep checkout fast and easy for all three payment methods instead of spending extra money pushing just one payment option, since customers use all three almost equally.
 
 2. **Category Sales vs. Average Item Price (*Revenue by category and average price per unit in a category*)**
