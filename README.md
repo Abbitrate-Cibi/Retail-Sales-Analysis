@@ -2,10 +2,10 @@
 
 * **Business Scenario:** A multi-category retailer wants to evaluate annual sales performance, identify underperforming locations, and                              optimize category discounts.
 * **Core Business Questions to Answer:**
-  - What are total revenue, total quantity sold, and average order value across all payment channels?
-  - Which product categories drive the highest profit margins vs. revenue volume?
-  - How does sales performance vary between in-store vs. online across different regions?
-  - Are applied discounts driving higher purchase volume, or just eroding overall margins?
+  - What are total revenue, total quantity sold, and average order value across all payment channels annually?
+  - What are the core revenue drivers for product categories when considering revenue volume and the average price per unit?
+  - How does sales performance vary between in-store vs. online ?
+  - Are applied discounts driving higher purchase volume, or just reducing overall revenue?
 
 * **A preview of raw retail sales data:**
 
